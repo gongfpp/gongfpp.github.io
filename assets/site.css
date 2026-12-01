@@ -178,6 +178,11 @@ h1,h2,h3,h4,p{margin:0}
 .footer-brand small{display:block;color:var(--dim);font-size:11px;letter-spacing:.04em;margin-top:6px}
 .footer-links{display:flex;gap:22px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted);flex-wrap:wrap}
 .footer-links a:hover{color:var(--accent)}
+.privacy-content{max-width:74ch;margin-inline:auto}
+.privacy-content section+section{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.privacy-content h2,.privacy-content h3{margin:1.4em 0 .4em;color:var(--fg)}
+.privacy-content p{margin-bottom:12px;color:var(--muted);line-height:1.8}
+.privacy-content a,.privacy-language a{text-decoration:underline;text-underline-offset:.2em}
 .beian-bar{border-top:1px solid var(--line);padding:18px 40px 22px;display:flex;flex-wrap:wrap;
   gap:14px 22px;align-items:center;justify-content:center;font-size:12.5px;color:var(--dim)}
 .beian-bar a{color:var(--muted);transition:color .18s ease;display:inline-flex;align-items:center;gap:6px}
