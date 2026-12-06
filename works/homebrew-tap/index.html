@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>homebrew-tap · 城下秋草作品集</title>
-<meta name="description" content="自建 Homebrew tap，让 macOS 工具走标准方式安装与升级。">
+<meta name="description" content="自己写的 macOS 工具，用一条 brew 命令装好，以后升级也跟着 brew 走。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/homebrew-tap/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="homebrew-tap · 城下秋草作品集">
-<meta property="og:description" content="自建 Homebrew tap，让 macOS 工具走标准方式安装与升级。">
+<meta property="og:description" content="自己写的 macOS 工具，用一条 brew 命令装好，以后升级也跟着 brew 走。">
 <meta property="og:url" content="https://gongfpp.icu/works/homebrew-tap/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,15 +40,15 @@
       <div>
         <div class="d-kicker">工具与工程 / Tools &amp; Engineering</div>
         <h1>homebrew-tap</h1>
-        <p class="d-lede">自建 Homebrew tap，让 macOS 工具走标准方式安装与升级。</p>
+        <p class="d-lede">自己写的 macOS 工具，用一条 brew 命令装好，以后升级也跟着 brew 走。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/homebrew-tap-1.webp" alt="自建 Homebrew Tap，一条命令装到 Mac" loading="eager"></figure>
-        <p class="d-body">把自己写的 macOS 工具放进 Homebrew 的分发体系里：一条 brew 命令装好，升级也跟着 brew 走，不必手动下载 zip。</p>
+        <p class="d-body">手动下载 zip、解压、拖进应用程序文件夹、每次更新再重复一遍，很烦。这个 tap 把工具接进 Homebrew 的分发体系：安装、升级、卸载都用标准命令完成。</p>
         
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>按 Homebrew 的 Formula 规范组织仓库结构与版本号</span></li>
-          <li><span>配合 release 产物做校验，避免分发到错误架构的包</span></li>
-          <li><span>用户侧安装、升级、卸载都回归标准命令</span></li>
+          <li><span>brew install 一条命令装好</span></li>
+          <li><span>新版本通过 brew upgrade 更新，不用重新下载</span></li>
+          <li><span>卸载干净，不留残余文件</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">Ruby</span><span class="tag">Homebrew Formula</span><span class="tag">macOS 分发</span></div>

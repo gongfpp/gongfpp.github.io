@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MediaGrab · 城下秋草作品集</title>
-<meta name="description" content="Chrome 扩展 + 本机服务，在任意视频页面点一下就把视频下下来。">
+<meta name="description" content="在任意视频页面点一下，视频就存到本地，不用再对着几十条 m3u8 猜哪条是正片。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/mediagrab/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="MediaGrab · 城下秋草作品集">
-<meta property="og:description" content="Chrome 扩展 + 本机服务，在任意视频页面点一下就把视频下下来。">
+<meta property="og:description" content="在任意视频页面点一下，视频就存到本地，不用再对着几十条 m3u8 猜哪条是正片。">
 <meta property="og:url" content="https://gongfpp.icu/works/mediagrab/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,15 +40,15 @@
       <div>
         <div class="d-kicker">工具与工程 / Tools &amp; Engineering</div>
         <h1>MediaGrab</h1>
-        <p class="d-lede">Chrome 扩展 + 本机服务，在任意视频页面点一下就把视频下下来。</p>
+        <p class="d-lede">在任意视频页面点一下，视频就存到本地，不用再对着几十条 m3u8 猜哪条是正片。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/mediagrab-1.webp" alt="扩展弹窗：识别当前页面视频、复制直链与画质选择" loading="eager"></figure>
-        <p class="d-body">解决一个很具体的问题：在扩展面板里对着几十条 m3u8 猜哪条是自己的视频。点一下按钮，识别、解析、合并全部交给它。优先走浏览器直链，只在必要时才动用 yt-dlp。</p>
+        <p class="d-body">想保存一段课程、一场直播回放，打开开发者工具翻请求，最后下到的常常是广告切片。MediaGrab 把识别、解析、合并收进一次点击：优先走浏览器直链，只在必要时才调用 yt-dlp，进度和结果都显示在扩展面板里。</p>
         <p class="d-body">Chrome 扩展 + 本机服务 · 图中处于识别阶段，安装步骤见仓库。</p>
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>页面暴露单文件直链时直接交给 Chrome 下载器，不启动任何后台进程</span></li>
-          <li><span>音视频分离流（B 站、YouTube）才回落到 yt-dlp，自动选最高画质并调 ffmpeg 合轨</span></li>
-          <li><span>错误提示区分「网络抖动可重试」与「代理挂了重试无用」，不把用户当日志阅读器</span></li>
+          <li><span>扩展面板一键开始，自动认出页面里真正的视频流</span></li>
+          <li><span>直链能下就直接下，遇到加密或分片再交给本机服务处理</span></li>
+          <li><span>进度和失败原因都在面板里，不用猜</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">Chrome Extension</span><span class="tag">Native Messaging</span><span class="tag">yt-dlp</span><span class="tag">ffmpeg</span></div>

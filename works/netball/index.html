@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NetBall · 城下秋草作品集</title>
-<meta name="description" content="macOS 菜单栏实时流量监控，能穿透 Clash / mihomo 把流量还原到真实应用。">
+<meta name="description" content="菜单栏上一直看得见当前网速；开了代理，也能知道流量到底是哪个应用在用。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/netball/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="NetBall · 城下秋草作品集">
-<meta property="og:description" content="macOS 菜单栏实时流量监控，能穿透 Clash / mihomo 把流量还原到真实应用。">
+<meta property="og:description" content="菜单栏上一直看得见当前网速；开了代理，也能知道流量到底是哪个应用在用。">
 <meta property="og:url" content="https://gongfpp.icu/works/netball/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,7 +40,7 @@
       <div>
         <div class="d-kicker">原生应用 / Native Apps</div>
         <h1>NetBall</h1>
-        <p class="d-lede">macOS 菜单栏实时流量监控，能穿透 Clash / mihomo 把流量还原到真实应用。</p>
+        <p class="d-lede">菜单栏上一直看得见当前网速；开了代理，也能知道流量到底是哪个应用在用。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/netball-1.webp" alt="实时流量面板：上下行曲线与按进程排序的流量列表" loading="eager"></figure>
         <div class="shot-note">更多界面 / 1 张</div>
         <div class="d-gallery">
@@ -49,13 +49,13 @@
             <span class="shot-cap">悬浮球仪表：累计上下行总量与实时速率</span>
           </figure>
         </div>
-        <p class="d-body">菜单栏常驻显示上下行速率，需要排查时展开进程排行，也可切成桌面悬浮球。难点不在读流量，而在代理环境下「这条流量到底是谁的」——它把被代理吞掉的流量重新归到真实进程上。</p>
+        <p class="d-body">下载变慢时，第一反应是「谁在占带宽」，但开着 Clash 或 mihomo 时，系统流量都算在代理头上。NetBall 把被代理吞掉的流量还原到真实应用：菜单栏常驻上下行速率，点开看进程排行，也能拖成桌面悬浮球。</p>
         <p class="d-body">macOS 菜单栏工具 · 图中速率为示例数据；下载前请查看发布页的系统与安装要求。</p>
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>三种显示形态：纯菜单栏、展开面板、桌面悬浮球，7 种紧凑样式可换</span></li>
-          <li><span>穿透 Clash / mihomo 的流量中转，按真实应用而非代理进程归类</span></li>
-          <li><span>累计统计可一键重置周期，长期挂后台不吃资源</span></li>
+          <li><span>菜单栏常驻上下行速率，点开就是实时进程排行</span></li>
+          <li><span>穿透 Clash / mihomo，把流量算回真正发起请求的应用</span></li>
+          <li><span>可切换桌面悬浮球，全屏或游戏时也不挡视线</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">Swift</span><span class="tag">macOS 菜单栏</span><span class="tag">系统网络统计</span><span class="tag">进程归因</span></div>

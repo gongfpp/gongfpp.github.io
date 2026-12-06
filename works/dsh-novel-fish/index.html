@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>dsh-novel-fish · 城下秋草作品集</title>
-<meta name="description" content="只在展开指定推理步骤时读取本地小说的插件，全程不发模型请求。">
+<meta name="description" content="在 DeepSeek Harness 里看小说，内容只在展开某个推理步骤时读取，全程不调用模型。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/dsh-novel-fish/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="dsh-novel-fish · 城下秋草作品集">
-<meta property="og:description" content="只在展开指定推理步骤时读取本地小说的插件，全程不发模型请求。">
+<meta property="og:description" content="在 DeepSeek Harness 里看小说，内容只在展开某个推理步骤时读取，全程不调用模型。">
 <meta property="og:url" content="https://gongfpp.icu/works/dsh-novel-fish/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,15 +40,15 @@
       <div>
         <div class="d-kicker">工具与工程 / Tools &amp; Engineering</div>
         <h1>dsh-novel-fish</h1>
-        <p class="d-lede">只在展开指定推理步骤时读取本地小说的插件，全程不发模型请求。</p>
+        <p class="d-lede">在 DeepSeek Harness 里看小说，内容只在展开某个推理步骤时读取，全程不调用模型。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/dsh-novel-fish-1.webp" alt="同一问题下的 A/B 两段输出对比记录" loading="eager"></figure>
-        <p class="d-body">把阅读内容藏在宿主界面的交互结构里，只有在特定操作下才从本地读取。数据不出本机，也不产生模型调用。</p>
+        <p class="d-body">想在等待模型输出的间隙读两页，又不想把阅读记录发到任何地方。这个插件把小说藏在界面的推理步骤里：只有展开时才从本地读取，收起就消失，不产生模型请求，也不上传内容。</p>
         
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>本地文件读取，无网络请求，无模型调用</span></li>
-          <li><span>复用宿主已有的展开/收起交互，不额外造轮子</span></li>
-          <li><span>仅在指定步骤触发渲染，平时不占资源</span></li>
+          <li><span>只有展开指定步骤才显示内容，收起后不留痕迹</span></li>
+          <li><span>全程本地读取，不发送到模型</span></li>
+          <li><span>作为 DSH 插件安装，和现有工作流共存</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">JavaScript</span><span class="tag">本地优先</span><span class="tag">插件机制</span></div>

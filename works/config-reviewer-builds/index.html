@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>配置评审台 · 构建产物 · 城下秋草作品集</title>
-<meta name="description" content="配置评审台的 Windows 离线安装包构建流程，仓库只放构建产物，不含明文源码。">
+<meta name="description" content="配置评审台的 Windows 离线安装包，下载即装，不需要联网。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/config-reviewer-builds/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="配置评审台 · 构建产物 · 城下秋草作品集">
-<meta property="og:description" content="配置评审台的 Windows 离线安装包构建流程，仓库只放构建产物，不含明文源码。">
+<meta property="og:description" content="配置评审台的 Windows 离线安装包，下载即装，不需要联网。">
 <meta property="og:url" content="https://gongfpp.icu/works/config-reviewer-builds/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,15 +40,15 @@
       <div>
         <div class="d-kicker">工具与工程 / Tools &amp; Engineering</div>
         <h1>配置评审台 · 构建产物</h1>
-        <p class="d-lede">配置评审台的 Windows 离线安装包构建流程，仓库只放构建产物，不含明文源码。</p>
+        <p class="d-lede">配置评审台的 Windows 离线安装包，下载即装，不需要联网。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/config-reviewer-builds-1.webp" alt="配置评审台的构建产物与版本记录" loading="eager"></figure>
-        <p class="d-body">把一个 Rust + Tauri 应用变成可交付的 Windows 离线安装包：构建、签名、版本归档都在流水线里完成，源码与产物分离。</p>
+        <p class="d-body">内网机器常常不能连外网，也没法现场编译。这个仓库只放构建好的 Windows 离线安装包：下载、安装、开始评审；源码与产物分离，安装包里不含明文源码。</p>
         
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>PowerShell 脚本驱动构建与打包，产物按版本归档</span></li>
-          <li><span>源码与构建产物分仓，公开仓库不含明文实现</span></li>
-          <li><span>面向前文所述的无外网环境，安装包自带运行依赖</span></li>
+          <li><span>离线安装，适合没有外网的内网环境</span></li>
+          <li><span>版本与源码提交对应，出问题能追到具体构建</span></li>
+          <li><span>只提供产物，不公开源码</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">PowerShell</span><span class="tag">Windows 打包</span><span class="tag">产物归档</span></div>

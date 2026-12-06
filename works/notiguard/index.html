@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>消息哨兵 NotiGuard · 城下秋草作品集</title>
-<meta name="description" content="Android 原生通知与短信关键字监听，命中后走系统通知、跨应用悬浮窗、声音或震动提醒。">
+<meta name="description" content="等一条重要通知时，让手机自己提醒你：关键字一出现，声音、震动或悬浮窗立刻到位。">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://gongfpp.icu/works/notiguard/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="城下秋草作品集">
 <meta property="og:title" content="消息哨兵 NotiGuard · 城下秋草作品集">
-<meta property="og:description" content="Android 原生通知与短信关键字监听，命中后走系统通知、跨应用悬浮窗、声音或震动提醒。">
+<meta property="og:description" content="等一条重要通知时，让手机自己提醒你：关键字一出现，声音、震动或悬浮窗立刻到位。">
 <meta property="og:url" content="https://gongfpp.icu/works/notiguard/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
@@ -40,15 +40,15 @@
       <div>
         <div class="d-kicker">原生应用 / Native Apps</div>
         <h1>消息哨兵 NotiGuard</h1>
-        <p class="d-lede">Android 原生通知与短信关键字监听，命中后走系统通知、跨应用悬浮窗、声音或震动提醒。</p>
+        <p class="d-lede">等一条重要通知时，让手机自己提醒你：关键字一出现，声音、震动或悬浮窗立刻到位。</p>
         <figure class="d-cover"><img data-zoom src="/assets/shots/notiguard-1.webp" alt="通知总开关与按类型分组的管理界面" loading="eager"></figure>
-        <p class="d-body">实时监听系统通知与短信，对自定义关键字做匹配，命中后立即提醒。监听来源、关键字列表与提醒方式全部可配。读取其它 App 的通知与短信是 Android 独有能力，因此只做 Android，不做 iOS 的等价实现。</p>
+        <p class="d-body">抢票、等面试结果、盯客户回复，靠不停解锁手机看通知很累。消息哨兵监听系统通知与短信，命中你设的关键字就立刻提醒，监听来源、关键字列表和提醒方式都能自己配。读取其它应用的通知是 Android 独有的能力，所以只做 Android。</p>
         
         <div class="d-sec-h">做了什么</div>
         <ul class="d-points">
-          <li><span>基于 NotificationListenerService 监听全系统通知，基于 ContentObserver 监听短信收件箱</span></li>
-          <li><span>命中后用 TYPE_APPLICATION_OVERLAY 做跨应用悬浮窗，不打断当前操作</span></li>
-          <li><span>在 README 里明确写出锁屏可见与悬浮窗的隐私风险，并给出规避建议</span></li>
+          <li><span>关键字、通知来源、提醒方式都能改，不同事情用不同规则</span></li>
+          <li><span>命中后可走系统通知、跨应用悬浮窗、声音或震动，不用一直盯着屏幕</span></li>
+          <li><span>不用一直守着屏幕，重要消息会主动找到你</span></li>
         </ul>
         <div class="d-sec-h">技术栈</div>
         <div class="stack-tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">NotificationListenerService</span><span class="tag">Android 8.0+</span></div>
